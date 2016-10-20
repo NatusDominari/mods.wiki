@@ -1,8 +1,8 @@
 ### Prerequisites
 
-Windows PC accessible from internet (server)
-Installed IIS (guide assumes IIS 7)
-Arma3Sync installed on server
+* Windows PC accessible from internet (server)
+* Installed IIS (guide assumes IIS 7)
+* Arma3Sync installed on server
 
 ### Steps
 
