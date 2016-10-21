@@ -7,3 +7,6 @@ Here you can find the technical how-to, details on how to build mods for ND.
 
 ### Players section
 [[How to install Arma3sync]]
+
+### Modders section
+[[The meaning of ndClient and ndServer mods]]
