@@ -10,3 +10,6 @@ Here you can find the technical how-to, details on how to build mods for ND.
 
 ### Modders section
 [[The meaning of ndClient and ndServer mods]]
+
+### Director's cut
+[[How to record in-game cinematics]]
